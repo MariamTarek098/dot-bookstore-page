@@ -26,7 +26,7 @@ The website was tested on mobile using Lighthouse.
 
 The screenshot below shows the Lighthouse results from the mobile audit.
 
-![Lighthouse mobile audit scores](lighthouse-before.png)
+![Lighthouse mobile audit scores](images/lighthouse-before.png)
 
 ## 3. Goals
 
