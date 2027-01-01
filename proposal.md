@@ -1,3 +1,7 @@
+**Author:** Mariam Tarek  
+**Group:** 1  
+**Date:** January 1, 2027
+
 # Dot Bookstore – Website Overhaul Proposal
 
 ## 1. Current Website
