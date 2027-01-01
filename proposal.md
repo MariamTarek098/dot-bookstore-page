@@ -20,7 +20,9 @@ The website was tested on mobile using Lighthouse.
 | Best Practices | 96 | Browser errors in console | Check and fix the errors. |
 | SEO | 100 | Automated checks passed | Keep a clear title and meta description. |
 
-![Lighthouse scores](lighthouse-before.png)
+The screenshot below shows the Lighthouse results from the mobile audit.
+
+![Lighthouse mobile audit scores](lighthouse-before.png)
 
 ## 3. Goals
 
